@@ -1,0 +1,264 @@
+scientific_names_norm,num_variants,variants,is_subset_case
+agrostis capillaris,2,"rhode island bent | colonial bent, colonial bentgrass",False
+agrostis gigantea,2,"redtop | black bent, redtop, water bentgrass",True
+agrostis mertensii,2,"northern agrostis | arctic bentgrass, northern bentgrass",False
+agrostis scabra,2,"rough bentgrass, rough hairgrass | rough bent, rough bentgrass, ticklegrass",False
+agrostis stolonifera,2,"creeping bentgrass | carpet bentgrass, creeping bent, creeping bentgrass, redtop, redtop bent, seaside bentgrass, spreading bent",True
+agrostis variabilis,2,"mountain bentgrass | mountain bentgrass, mountain redtop",True
+alectoris chukar,2,"chukar | chukar, chukar partridge",True
+amaranthus albus,2,"white amaranthus, white pigweed | pigweed, pigweed amaranth, prostrate pigweed, tumble pigweed, tumbleweed, white pigweed",False
+amaranthus retroflexus,2,"green amaranthus, red root amaranth | careless weed, red root amaranth, redroot amaranth, redroot pigweed, rough pigweed",False
+ambrosia artemisiifolia,2,"annual ragweed, common ragweed | annual ragweed, common ragweed, low ragweed, ragweed, roman wormwood, short ragweed, small ragweed",True
+anagallis arvensis,2,"scarlet pimpernel | pimpernel, scarlet pimpernel",True
+anthemis cotula,2,"mayweed, stinking chamomile | chamomile, dog fennel, dogfennel, mayweed, mayweed chamomile, mayweed dogfennel, stinking chamomile, stinkweed",True
+anthus rubescens,2,water pipit | american pipit,False
+apocynum androsaemifolium,2,"spreading dogbane | bitterroot, flytrap dogbane, spreading dogbane",True
+apocynum cannabinum,2,"clasping leaf dogbane, indianhemp | common dogbane, dogbane, hemp dogbane, indian hemp, prairie dogbane",False
+arabidopsis thaliana,2,"mouse ear cress, wall cress | mouse ear cress, mouseear cress",False
+arctium minus,2,"lesser burdock, lesser burrdock | beggars button, burdock, common burdock, lesser burdock, lesser burrdock, small burdock, smaller burdock, wild burdock, wild rhubarb",True
+arenaria serpyllifolia,2,"thyme leaf sandwort, thyme leaved sandwort | thymeleaf sandwort",False
+asparagus officinalis,2,"garden asparagus fern, wild asparagus | asparagus, garden asparagus",False
+avena sativa,2,"cultivated oat, oats | common oat, common oats, oat, oatgrass common, oats, wild oats",False
+barbarea vulgaris,2,"wintercress, yellow rocket | garden yellow rocket, garden yellowrocket, winter cress, yellow rocket",False
+bidens cernua,2,"nodding beggar ticks, stick tight | bur marigold, nodding beggartick, nodding beggarticks, nodding bur marigold, nodding burmarigold, nodding burr marigold, sticktight",False
+bidens tripartita,2,"stick tight, three lobe beggar ticks | three lobe beggarticks, threelobe beggarticks",False
+botrychium simplex,2,"least moonwort | least moonwort, little grapefern",True
+botrychium virginianum,2,"rattlesnake fern | common grapefern, rattlesnake fern",True
+branta bernicla,2,"brant | brant, brant goose, brent goose",True
+brassica rapa,2,"birds rape, rape mustard | birds rape, birdsrape mustard, field mustard, rape, rape mustard, turnip rape, wild mustard, wild rutabaga, wild turnip",True
+bromus japonicus,2,"japanese brome, japanese chess | japanese brome, japanese bromegrass, japanese chess",True
+bromus secalinus,2,"cheat grass, rye brome | bromegrass, cheat, chess, chess brome, rye brome, ryebrome",False
+bromus tectorum,2,"bromegrass, cheat grass | cheat grass, cheatgrass, downy brome, early chess, military grass, wild oats",False
+bulbostylis capillaris,2,"bulbostylis, dense tuft hair sedge | densetuft hairsedge, threadleaf beakseed",False
+butorides virescens,2,green backed heron | green heron,False
+calamagrostis canadensis,2,"bluejoint | bluejoint, bluejoint reedgrass",True
+callitriche heterophylla,2,"larger water starwort, water star wort | differentleaf waterstarwort",False
+canis lupus,2,"gray wolf | gray wolf, wolf",True
+cannabis sativa,2,"hemp, marijuana | grass, hashish, hemp, marijuana, mary jane, pot",True
+capsella bursa-pastoris,2,"common shepherds purse, shepherds purse | shepherds purse, shepherdspurse",False
+cardamine pensylvanica,2,"pennsylvania bitter cress, pennsylvania bittercress | pennsylvania bittercress, quaker bittercress",False
+carduus acanthoides,2,"spiny plumeless thistle | plumeless thistle, spiny plumeless thistle",True
+carex leptalea,2,"bristly stalk sedge, sedge | bristlestalked sedge, bristly stalk sedge, bristlystalked sedge",False
+carum carvi,2,"caraway | caraway, wild caraway",True
+castor canadensis,3,"american beaver, beaver | american beaver | beaver",True
+centaurea cyanus,2,"batchelors button, corn flower | bachelors button, cornflower, garden cornflower",False
+centrocercus urophasianus,2,"greater sage grouse, sage grouse | greater sage grouse",True
+cerastium fontanum ssp. vulgare,2,"common mouse ear chickweed | big chickweed, common mouse ear chickweed",True
+cerastium glomeratum,2,"mouse ear chickweed, sticky mouse ear chickweed | sticky chickweed",False
+cervus elaphus,2,wapiti or elk | rocky mountain elk,False
+charina bottae,2,rubber boa | northern rubber boa,False
+chen caerulescens,2,"snow goose | blue goose, snow goose",True
+cichorium intybus,2,"chickory, chicory | blue sailors, chickory, chicory, coffeeweed, common chicory, french endive, succory",True
+cinna latifolia,2,"slender wood reedgrass, woodreed | drooping woodreed, slender wood reed",False
+cirsium arvense,2,"canada thistle, crepping thistle | canada thistle",True
+cirsium scariosum,2,everts thistle | meadow thistle,False
+cirsium vulgare,2,"bull thistle | bull thistle, common thistle, spear thistle",True
+columba livia,3,"rock dove | common pigeon, rock dove, rock pigeon | rock pigeon",True
+conium maculatum,2,"poison hemlock | cigue maculee, cigue tachetee, deadly hemlock, poison hemlock, poison parsley",True
+conyza canadensis,2,"horse weed | canada horseweed, canadian horseweed, horseweed, horseweed fleabane, mares tail, marestail",False
+corallorrhiza wisteriana,2,"spring coralroot | coralroot, spring coralroot",True
+coreopsis lanceolata,2,lanceleaf tickseed | garden coreopsis,False
+corynorhinus townsendii,2,"mule eared bat, pacific townsends big eared bat, townsends big eared bat, western big eared bat, western long eared bat, western lump nosed bat | townsends big eared bat",True
+crepis capillaris,2,"hawks beard, smooth hawksbeard | smooth hawks beard, smooth hawksbeard",False
+cynodon dactylon,2,"bermuda grass | bermudagrass, chiendent pied de poule, common bermudagrass, devilgrass, grama seda, manienie, motie molulu",False
+cynoglossum officinale,2,"gypsyflower | common houndstongue, gypsy flower, gypsyflower, hounds tongue, houndstongue",True
+cyperus esculentus,2,"chufa flatsedge | chufa flatsedge, yellow nutgrass, yellow nutsedge",True
+dactylis glomerata,2,"orchard grass | cocksfoot, orchard grass, orchardgrass",True
+danthonia spicata,2,"poverty grass, poverty oat grass | poverty danthonia, poverty oatgrass, poverty wild oat grass",False
+daucus carota,2,"queen annes lace, wild carrot | birds nest, queen annes lace, wild carrot",True
+dianthus barbatus,2,sweet william | sweetwilliam,False
+didelphis virginiana,2,"virginia opossum, virginia oppossum | virginia opossum",True
+digitalis purpurea,2,"fox glove, purple foxglove | purple foxglove",True
+digitaria ischaemum,2,"smooth crabgrass | small crabgrass, smooth crab grass, smooth crabgrass",True
+digitaria sanguinalis,2,"crabgrass, hairy crabgrass | crabgrass, hairy crab grass, hairy crabgrass, large crabgrass, purple crabgrass, redhair crabgrass",True
+dipsacus fullonum,2,"teasel | common teasel, fullers teasel, teasel, venuscup teasle",True
+draba verna,2,"whitlow grass | spring draba, spring whitlowgrass",False
+drosera rotundifolia,2,"roundleaf sundew, sundew | roundleaf sundew",True
+dulichium arundinaceum,2,three way sedge | threeway sedge,False
+dumetella carolinensis,2,"gray catbird | gray catbird, grey catbird",True
+echinochloa crus-galli,2,"barnyard grass | barnyard grass, barnyardgrass, cockspur, japanese millet, large barnyard grass, watergrass",True
+eleocharis acicularis,2,"needle sedge | needle spikerush, needle spikesedge",False
+eleocharis palustris,2,"spike rush | common spikerush, creeping spike rush, creeping spikerush, marsh spike rush, spikesedge",False
+elodea nuttallii,2,western waterweed | waterweed,False
+empidonax wrightii,2,"gray flycatcher, grey flycatcher | gray flycatcher",True
+epilobium ciliatum ssp. ciliatum,2,"willow herb | coast willowweed, fringed willowherb",False
+epipactis helleborine,2,helleborine | broadleaf helleborine,False
+equisetum arvense,2,"field horsetail | common horsetail, field horsetail, scouringrush, western horsetail",True
+equisetum hyemale var. affine,2,"scouringrush horsetail | scouringrush horsetail, stout scouringrush, tall scouring rush",True
+eragrostis cilianensis,2,"stinkgrass | candy grass, lovegrass, stink grass, stinkgrass, strongscented lovegrass",True
+erethizon dorsatum,2,"common porcupine, porcupine | porcupine",True
+erigeron annuus,2,"daisy fleabane, white top fleabane | annual fleabane, eastern daisy fleabane",False
+erigeron strigosus,2,"daisy fleabane | daisy fleabane, prairie fleabane, rough fleabane",True
+erodium cicutarium,2,"pin clover | alfilaree, alfilaria, california filaree, cutleaf filaree, filaree, redstem filaree, redstem storks bill, storks bill",False
+erysimum cheiranthoides,2,"worm seed mustard, worm seed wallflower | treacle wallflower, wallflower mustard, worm seed wallflower, wormseed mustard, wormseed wallflower",False
+festuca rubra,2,"red fescue | ravine fescue, red fescue",True
+fragaria vesca,2,thin leaved strawberry | woodland strawberry,False
+fragaria virginiana,2,"virginia strawberry, wild strawberry | thickleaved wild strawberry, virginia strawberry, wild strawberry",True
+galium aparine,2,"catchweed bedstraw, cleavers | bedstraw, catchweed bedstraw, cleavers, cleaverwort, goose grass, scarthgrass, sticky willy, stickywilly, white hedge",True
+galium triflorum,2,"fragrant bedstraw | fragrant bedstraw, sweet bedstraw, sweetscented bedstraw",True
+gavia immer,2,"common loon | common loon, great northern diver, great northern loon",True
+gavia pacifica,2,"pacific diver, pacific loon | pacific loon",True
+geranium carolinianum,2,"carolina cranes bill, carolina cranesbill | carolina cranes bill, carolina geranium",False
+glaucidium gnoma,2,"mountain pygmy owl, northern pygmy owl | northern pygmy owl",True
+glechoma hederacea,2,"gill over the ground, ground ivy | creeping charlie, gill over the ground, ground ivy, groundivy, haymaids",True
+glyceria striata,2,"fowl manna grass, striate mannagrass | fowl manna grass, fowl mannagrass",False
+gratiola neglecta,2,"clammy hedge hyssop, hedge hyssop | clammy hedge hyssop, clammy hedgehyssop, drug hedgehyssop, hedge hyssop, neglected hedgehyssop",True
+helianthus annuus,2,"common sunflower | annual sunflower, common sunflower, sunflower, wild sunflower",True
+heracleum lanatum,2,"masterwort | common cowparsnip, cow parsnip",False
+hesperis matronalis,2,"dames rocket | dames rocket, dames violet, mother of the evening",True
+hieracium caespitosum,2,"field hawkweed | meadow hawkweed, yellow hawkweed",False
+holcus lanatus,3,"common velvet grass, velvetgrass | common velvetgrass, yorkshire fog | common velvetgrass, velvetgrass, yorkshire fog",True
+hordeum pusillum,2,"little barley | little barley, little wildbarley",True
+hypericum perforatum,2,"a st johns wort, common st johns wort | common st johns wort, common st johnswort, klamath weed, klamathweed, st johns wort, st johnswort",False
+hypochaeris radicata,3,"cats ear, spotted cats ear | gosmore, hairy cats ear, spotted cats ear | common cats ear, false dandelion, frogbit, gosmore, hairy cats ear, hairy catsear, spotted catsear",False
+juncus brevicaudatus,2,"narrow panicled rush, short caudate rush | narrow panicle rush, narrowpanicle rush",False
+juncus dudleyi,2,"dudleys rush | dudley rush, dudleys rush",True
+juncus tenuis,2,"poverty rush | field rush, path rush, poverty rush, slender rush, slender yard rush, wiregrass",True
+lactuca biennis,2,"tall blue lettuce | tall blue lettuce, wild blue lettuce",True
+lactuca serriola,2,"prickly lettuce | china lettuce, prickly lettuce, wild lettuce",True
+lamium amplexicaule,2,"common deadnettle, henbit | common henbit, giraffehead, henbit, henbit deadnettle",False
+lanius excubitor,2,"great grey shrike, northern shrike | northern shrike",True
+lathyrus latifolius,2,"broad leaf peavine, everlasting pea | everlasting pea, everlasting peavine, perennial pea, perennial peavine, perennial sweetpea",False
+lemna gibba,2,"swollen duckweed | inflated duckweed, swollen duckweed",True
+lemna valdiviana,2,"duckweed, pale duckweed | pale duckweed, valdivia duckweed, valdivias duckweed",False
+lepidium campestre,2,"cow cress, field pepper grass | cream anther field pepperwort, field pepperweed",False
+leucanthemum vulgare,2,"daisy | ox eye daisy, oxeye daisy, oxeyedaisy",False
+linaria vulgaris,2,"butter and eggs | butter and eggs, flaxweed, greater butter and eggs, jacobs ladder, ramsted, wild snapdragon, yellow toadflax",True
+lindernia dubia,2,"moistbank pimpernel, yellow seed false pimpernel | moistbank pimpernel, shortstalk lindernia, yellow seed false pimpernel, yellowseed false pimpernel",True
+lindernia dubia var. anagallidea,2,"false pimpernel | false pimpernel, yellow seed false pimpernel, yellowseed false pimpernel",True
+lolium perenne,2,"perennial ryegrass | italian ryegrass, perennial rye grass, perennial ryegrass",True
+ludwigia palustris,2,"water purslane | marsh primrose willow, marsh seedbox",False
+lunaria annua,2,"annual honesty, moneyplant | annual honesty",True
+lutra canadensis,2,northern river otter | river otter,False
+luzula multiflora,2,"common woodrush, wood rush | common wood rush, common woodrush",False
+lycopodium annotinum,2,"stiff clubmoss | clubmoss, stiff club moss, stiff clubmoss",True
+lycopus americanus,2,"american bugleweed | american bugleweed, american water horehound, american waterhorehound, cut leaf water horehound, water horehound, waterhorehound",True
+lycopus uniflorus,2,"bugleweed, northern bugleweed | bugleweed, northern bugleweed, northern water horehound, oneflower bugleweed",True
+malus pumila,2,"apple, common apple | paradise apple",False
+malva neglecta,2,"common mallow, dwarf cheeseweed | buttonweed, cheeseplant, cheeseweed, common mallow, dwarf mallow, roundleaf mallow",False
+marrubium vulgare,2,"horehound | horehound, white horehound",True
+martes americana,2,"pine marten | american marten, marten",False
+medicago lupulina,2,"black medic, black medick | black medic, black medic clover, black medick, hop clover, hop medic, nonesuch, yellow trefoil",True
+melanerpes lewis,2,"lewis woodpecker, lewiss woodpecker | lewiss woodpecker",True
+melilotus albus,2,"white sweet clover | bokhara clover, honey clover, white melilot, white sweet clover",True
+melilotus officinalis,2,"yellow sweet clover | cornilla real, field melilot, ribbed melilot, yellow sweet clover, yellow sweetclover",True
+mentha arvensis,2,"corn mint | field mint, wild mint",False
+microtus longicaudus,2,"coronation island vole, long tailed vole | long tailed vole",True
+mimus polyglottos,2,"mockingbird, northern mockingbird | northern mockingbird",True
+mollugo verticillata,2,"carpet weed, green carpet weed | carpet weed, carpetweed, green carpet weed, green carpetweed, indian chickweed",True
+monotropa hypopithys,2,"american pinesap, pine sap | pinesap",False
+muhlenbergia schreberi,2,"drop seed, schreber muhly | nimblewill, nimblewill muhly",False
+mustela erminea,2,"ermine, short tailed weasel | ermine",True
+mustela vison,2,"mink | american mink, mink",True
+myotis californicus,2,"california myotis, californian myotis | california myotis",True
+myotis ciliolabrum,2,"small footed myotis, western small footed bat, western small footed myotis | small footed myotis",True
+myotis lucifugus,2,"little brown bat, little brown myotis | little brown myotis",True
+nepeta cataria,2,"catnip | catmint, catnip, catwort, field balm",True
+ochotona princeps,2,"american pika, pika | pika",True
+ondatra zibethicus,2,"muskrat | common muskrat, muskbeaver, muskrat",True
+orobanche uniflora,2,"naked broomrape, one flowered cancer root | naked broom rape, naked broomrape, oneflowered broomrape",False
+oxalis corniculata,2,"creeping woodsorrel | creeping oxalis, creeping woodsorrel, ihi, yellow oxalis, yellow wood sorrel",True
+oxalis dillenii,2,"dillens woodsorrel, yellow sorrel | dillens oxalis, slender yellow woodsorrel",False
+oxalis violacea,2,"violet wood sorrel | purple woodsorrel, violet wood sorrel, violet woodsorrel",True
+pandion haliaetus,2,"osprey | osprey, western osprey",True
+panicum capillare,2,"old witch panic grass, panic grass | annual witchgrass, common panic grass, common witchgrass, panicgrass, ticklegrass, tumble panic, tumbleweed grass, witches hair, witchgrass",False
+panicum miliaceum,2,"millet | blackseeded proso millet, broomcorn millet, broomcorn panic, hog millet, panic millet, panicum, proso, proso millet, wild millet, wild proso millet",False
+panicum rigidulum var. rigidulum,2,"redtop panicum | redtop panicgrass, redtop panicum",True
+parietaria pensylvanica,2,"pellitory, pennsylvania pellitory | pennsylvania pellitory",True
+passerella iliaca,2,"fox sparrow | fox sparrow, red fox sparrow",True
+pastinaca sativa,2,"parsnip, wild parsnip | wild parsnip",True
+peromyscus maniculatus,2,"deer mouse | deer mouse, north american deermouse",True
+petrochelidon pyrrhonota,2,"cliff swallow | american cliff swallow, cliff swallow",True
+phalaris arundinacea,2,"reed canary grass | reed canary grass, reed canarygrass",True
+phleum pratense,2,"common timothy, meadow timothy | common timothy, timothy",False
+pica hudsonia,2,"black billed magpie, magpie | black billed magpie",True
+plantago lanceolata,2,"english plantain, ribgrass | buckhorn plantain, english plantain, lanceleaf indianwheat, lanceleaf plantain, narrowleaf plantain, ribgrass, ribwort",True
+plantago major,2,"nipple seed plantain, plantain | broadleaf plantain, buckhorn plantain, common plantain, great plantain, rippleseed plantain",False
+poa annua,2,"annual blue grass, annual bluegrass | annual blue grass, annual bluegrass, walkgrass",True
+poa compressa,2,"canada bluegrass, wiregrass | canada bluegrass, flat stem blue grass",False
+poa palustris,2,"fowl bluegrass, marsh bluegrass | fowl blue grass, fowl bluegrass",False
+poa pratensis,2,"junegrass, kentucky bluegrass | kentucky bluegrass",True
+poa trivialis,2,"bluegrass, scribner bluegrass | rough bluegrass",False
+podiceps nigricollis,2,"black necked grebe, eared grebe | eared grebe",True
+polioptila caerulea,2,"blue gray gnatcatcher | blue gray gnatcatcher, blue grey gnatcatcher",True
+polygonum amphibium var. emersum,2,"knotweed | colored smartweed, devils shoestring, longroot smartweed, swamp smartweed, tanweed",False
+polygonum aviculare,2,"bird knotweed | prostrate knotweed, yard knotweed",False
+polygonum convolvulus,2,"black bindweed | black bindweed, climbing buckwheat, climbing knotweed, cornbind, dullseed cornbind, pink smartweed, wild buckwheat",True
+polygonum hydropiperoides,2,"a smartweed, swamp smartweed | swamp smartweed",True
+polygonum lapathifolium,2,"dock leaf smartweed, smartweed | curltop ladysthumb, curlytop knotweed, curlytop smartweed, dock leaf smartweed, nodding smartweed, pale smartweed",False
+polygonum persicaria,2,"ladys thumb | ladys thumb, ladysthumb, ladysthumb smartweed, spotted knotweed, spotted ladysthumb, spotted smartweed",True
+portulaca oleracea,2,"common purslane | akulikuli kula, common purslane, duckweed, garden purslane, little hogweed, purslane, pursley, wild portulaca",True
+potamogeton amplifolius,2,"broad leaved pondweed, large leaf pondweed | largeleaf pondweed",False
+potamogeton epihydrus,2,"nuttall pondweed, ribbonleaf pondweed | ribbonleaf pondweed",True
+potamogeton nodosus,2,"longleaf pondweed | long leaf pondweed, longleaf pondweed",True
+potentilla argentea,2,"silver cinquefoil | silver cinquefoil, silver leaf cinquefoil",True
+potentilla norvegica,2,"norwegian cinquefoil, rough cinquefoil | norwegian cinquefoil",True
+potentilla recta,2,"rough fruited cinquefoil, sulphur cinquefoil | erect cinquefoil, roughfruit cinquefoil, sulphur cinquefoil",False
+procyon lotor,3,"common raccoon, raccoon | common raccoon, northern raccoon, raccoon | raccoon",True
+prunella vulgaris,2,"heal all, self heal | common selfheal, heal all, healall, selfheal",False
+puma concolor,3,"panther mountain lion | cougar, mountain lion, puma | mountain lion",True
+rana catesbeiana,2,"american bullfrog | american bullfrog, bullfrog",True
+ranunculus repens,2,"creeping butter cup, creeping buttercup | creeping buttercup",True
+riparia riparia,2,"bank swallow | bank swallow, sand martin",True
+rorippa nasturtium-aquaticum,2,"true watercress, watercress | watercress",True
+rorippa palustris ssp. fernaldiana,2,"fernalds yellowcress | bog yellowcress, fernald yellowcress, fernalds yellowcress",True
+rosa eglanteria,2,"sweet brier, sweetbrier | sweetbriar rose",False
+rotala ramosior,2,"rotala, toothcup | lowland rotala, lowland toothcup, rotala",False
+rudbeckia hirta var. pulcherrima,2,"narrow leaved black eyed susan | blackeyed susan, pinewoods coneflower",False
+rumex acetosella,2,"sheep sorrel, sheep sorrell | common sheep sorrel, field sorrel, red sorrel, sheep sorrel",False
+rumex crispus,2,"curled dock, curly dock | curly dock, narrowleaf dock, sour dock, yellow dock",False
+salix exigua,2,"coyote willow, desert willow, narrowleaf willow, sandbar willow | narrow leaved willow",False
+salvelinus fontinalis,2,"brook trout | aurora trout, brook trout, charr, coaster brook trout, salter, sea trout",True
+sanicula marilandica,2,"black snake root, black snakeroot | black sanicle, maryland black snakeroot, maryland sanicle",False
+saponaria officinalis,2,"bouncing bet, soapwort | bouncing bet, bouncingbet, bouncingbet soapweed, soapwort, sweet betty",True
+scirpus cyperinus,2,"bulrush, cottongrass bulrush | bulrush, woolgrass",False
+secale cereale,2,"cultivated rye, rye | cereal rye, common rye, cultivated annual rye, cultivated rye, rye",True
+setaria pumila,2,"glaucous foxtail | cattail grass, yellow bristle grass, yellow bristlegrass",False
+setaria viridis,2,"green bristle grass, green foxtail | bottle grass, green bristle grass, green bristlegrass, green foxtail, pigeongrass, wild millet",True
+silene antirrhina,2,"sleepy catchfly | catchfly, sleepy campion, sleepy catchfly, sleepy silene",True
+silene latifolia ssp. alba,2,"bladder campion | bladder campion, evening lychnis, white campion, white cockle",True
+silene vulgaris,2,"bladder campion | bladder campion, bladder silene, cowbell, maidens tears, maidenstears, rattleweed",True
+sisymbrium officinale,2,"hairy pod hedgemustard, hedge mustard | hairypod hedgemustard, hedge mustard, hedge tumblemustard, hedgemustard, hedgeweed, wild mustard",False
+solidago gigantea,2,"a goldenrod, tall goldenrod | giant goldenrod",False
+soliva sessilis,2,"field soliva | field burrweed, field soliva",True
+sonchus asper,2,"spiney leaved sonchus, spiny leaf sowthistle | perennial sowthistle, prickly sow thistle, prickly sowthistle, spiny leaf sow thistle, spiny sowthistle",False
+sorex cinereus,2,"common shrew, masked shrew | cinereus shrew, common shrew, masked shrew",True
+sorex hoyi,2,"pygmy shrew | american pygmy shrew, pygmy shrew",True
+sorex monticolus,2,dusky shrew | montane shrew,False
+sorex palustris,2,"water shrew | american water shrew, northern water shrew, water shrew",True
+spilogale putorius,2,eastern spotted skunk | spotted skunk,False
+stellaria longifolia,2,"long leaved stitchwort, longleaf stitchwort | long leaf starwort, longleaf chickweed, longleaf starwort",False
+stellaria media,2,"common chickweed, common starwort | chickweed, common chickweed, nodding chickweed",False
+strix nebulosa,2,"great gray owl, great grey owl | great gray owl",True
+sturnus vulgaris,2,"european starling | common starling, european starling",True
+sus scrofa,2,"feral hog, wild pig | pig, pig feral, wild boar",False
+tamias umbrinus,2,uinta chipmunk | inyo chipmunk,False
+tanacetum vulgare,2,"common tansy | common tansy, garden tansy, golden buttons, tansy",True
+taraxacum laevigatum,2,"red seeded dandelion | red seed dandelion, rock dandelion",False
+taraxacum officinale,2,"brown seed dandelion, common dandelion | blowball, common dandelion, dandelion, faceclock",False
+taxidea taxus,2,"american badger, badger | badger",True
+thlaspi arvense,2,"field pennycress | fanweed, field pennycress, frenchweed, pennycress, stinkweed",True
+tragopogon porrifolius,2,"salsify | common salsify, goatsbeard, purple salsify, salsify",True
+trautvetteria caroliniensis,2,"carolina tassel rue, false bugbane | carolina bugbane, carolina tassel rue, falsebugbane",False
+trifolium aureum,2,yellow or hop clover | golden clover,False
+trifolium campestre,2,"low hop clover | big hop clover, field clover, large hop clover, lesser hop clover, low hop clover",True
+trifolium dubium,2,"smaller hop clover, suckling clover | hop clover, smallhop clover, suckling clover",False
+trifolium repens,2,"white clover | dutch clover, ladino clover, white clover, white dutch clover",True
+triticum aestivum,2,"cultivated wheat, wheat | common wheat, wheat",False
+typha latifolia,2,"broad leaf cattail, wideleaf cattail | broadleaf cattail, cattail, common cattail",False
+tyto alba,2,"barn owl, common barn owl | barn owl",True
+urocyon cinereoargenteus,2,"common gray fox, gray fox | gray fox",True
+ursus americanus,2,"black bear | american black bear, black bear",True
+utricularia intermedia,2,"flatleaf bladderwort | flat leaf bladderwort, flatleaf bladderwort, mountain bladderwort",True
+verbascum thapsus,2,"common mullein, great mullein | big taper, common mullein, flannel mullein, flannel plant, great mullein, mullein, velvet dock, velvet plant, woolly mullein",True
+veronica anagallis-aquatica,2,"brook pimpernell | blue water speedwell, water speedwell",False
+veronica arvensis,2,"corn speedwell | common speedwell, corn speedwell, rock speedwell, wall speedwell",True
+veronica persica,2,"perscians speedwell, speedwell | bird eye speedwell, birdseye speedwell, persian speedwell, winter speedwell",False
+vinca major,2,"large periwinkle | bigleaf periwinkle, greater periwinkle, periwinkle",False
+viola arvensis,2,"field pansy | european field pansy, field violet, wild pansy",False
+viola canadensis,2,"canadian white violet | canada violet, canadian white violet",True
+vireo solitarius,2,"blue headed vireo, solitary vireo | blue headed vireo",True
+vulpia bromoides,2,"fescue | brome fescue, brome six weeks grass, desert fescue",False
+vulpia myuros,2,"rattail fescue | foxtail fescue, rat tail fescue, rat tailed fescue, rattail fescue",True
+vulpia octoflora,2,"annual fescue | eight flower six weeks grass, pullout grass, sixweeks fescue, sixweeks grass",False
+zizia aptera,2,"golden alexanders | heart leaf alexanders, heartleaf alexanders, meadow zizia, meadowparsnip",False
